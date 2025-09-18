@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Inter", sans-serif;
+    overflow-x: hidden;
+}
+
+.nav-link{
+    color:#A6A6A6 !important ;
+}
+.nav-link:hover{
+    color:#54BD95 !important ;
+    text-decoration: underline; 
+
+}
+.home{
+    color: #191A15 !important;
+}
+.btn{
+    color: white !important;
+    background-color: #54BD95 !important;
+}
+.button{
+    color: #A6A6A6 !important;
+    background-color: white !important;
+}
+.butt{
+    color: #191A15 !important;
+    background-color:white !important;
+}
+.heed{
+    font-size: 60px;
+}
+.blur-circle {
+  position: absolute;       /* jahan place karna ho */
+  border-radius: 50%;       /* circle shape */
+  width: 300px;
+  height: 300px;
+  background:#54BD95;  /* light green shade */
+  filter: blur(170px);      /* blur for glow effect */
+  z-index: -1;              /* content ke piche bhejne ke liye */
+}
+.nav-circle{
+position: absolute;       /* jahan place karna ho */
+  border-radius: 50%;       /* circle shape */
+  width: 300px;
+  height: 300px;
+  background:#FFD6D6;  /* light green shade */
+  filter: blur(170px);      /* blur for glow effect */
+  z-index: -1;              /* content ke piche bhejne ke liye */
+}
+.icons{
+    color:#A6A6A6 ;
+}
+.test{
+    background-color: #F9F8FE;
+}
+.active-icon img{
+    background-image: url(images/Rectangle\ 90.png) no-repeat;
+}
+
+.feature {
+    width: 80px;
+    height: 80px;
+  background: url("images/Rectangle\ 90.png") no-repeat center center;
+  background-size: contain;
+  position: relative;
+}
+
+.feature .icon {
+  position: absolute;
+  top: 20px;   /* rectangle ke andar set karne ke liye */
+  left: 20px;
+  width: 35px;
+  height: 35px;
+}
+.bton{
+    color: #191A15 !important;
+    background-color: white !important;
+
+}
+.card {
+  border-radius: 16px;
+}
+
+.pro-card {
+  background-color: #6BC2A1;
+  color: #fff;
+  border: none;
+}
+.hello{
+    color: #191A15;
+}
+.btoo{
+    background-color: white !important;
+    color: #54BD95 !important;
+}
+.card-color{
+    background-color: #F9FAFB;
+}
+.sub-section{
+    background-color: #161C28;
+}
+
+.zoom:hover {
+  transform: scale(1.08);
+  transition: transform 0.4s ease;
+}
+.lift:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  transition: all 0.5s ease;
+}
+
