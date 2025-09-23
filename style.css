@@ -23,6 +23,12 @@ body{
     color: white !important;
     background-color: #54BD95 !important;
 }
+.btn:hover{
+    transform: scale(1.05);
+     color: white;
+    background-color: #54BD95;
+}
+
 .button{
     color: #A6A6A6 !important;
     background-color: white !important;
